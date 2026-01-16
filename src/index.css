@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  scrollbar-width: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
+.heading {
+  font-family: "Orbitron", sans-serif;
+}
+
+.secondHeading {
+  font-family: "Chakra Petch", sans-serif;
+}
+
+.hallow {
+  font-family: "Chakra Petch", sans-serif;
+  color: transparent;
+  -webkit-text-stroke: 2px black;
+}
+
+.lightHallow {
+  font-family: "Chakra Petch", sans-serif;
+  color: transparent;
+  -webkit-text-stroke: 2px black;
+}
