@@ -19,7 +19,7 @@ const TechStackPage = () => {
 
   return (
     <div className="w-full min-h-screen bg-gray-100">
-      <div className="max-w-6xl mx-auto px-5 md:px-10 py-8 md:py-20">
+      <div className="max-w-6xl mx-auto px-2 md:px-10 py-8 md:py-20">
 
         {/* HEADER */}
         <div className="border-b flex flex-col md:flex-row md:justify-between md:items-center gap-4 md:gap-0 pb-6">

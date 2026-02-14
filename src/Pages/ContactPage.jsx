@@ -19,26 +19,36 @@ const ContactPage = () => {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
 
-          <button className="w-1/2 sm:w-auto flex gap-2 items-center justify-center px-8 md:px-10 py-2 border border-black rounded-full text-sm tracking-wide hover:bg-black hover:text-white transition">
-            <a href="" className='flex gap-2 items-center justify-center'>
-              <IoIosMail className="text-xl" />
-              Gmail
-            </a>
-          </button>
+          {/* Gmail */}
+          <a
+            href="mailto:your-email@gmail.com"
+            className="w-1/2 sm:w-auto flex gap-2 items-center justify-center px-8 md:px-10 py-2 border border-black rounded-full text-sm tracking-wide hover:bg-black hover:text-white transition"
+          >
+            <IoIosMail className="text-xl" />
+            Gmail
+          </a>
 
-          <button className="w-1/2 sm:w-auto flex gap-2 items-center justify-center px-8 md:px-10 py-2 border border-black rounded-full text-sm tracking-wide hover:bg-black hover:text-white transition">
-            <a href="" className='flex gap-2 items-center justify-center'>
-              <BsLinkedin className="text-md" />
-              LinkedIn
-            </a>
-          </button>
+          {/* LinkedIn */}
+          <a
+            href="https://www.linkedin.com/feed/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-1/2 sm:w-auto flex gap-2 items-center justify-center px-8 md:px-10 py-2 border border-black rounded-full text-sm tracking-wide hover:bg-black hover:text-white transition"
+          >
+            <BsLinkedin className="text-md" />
+            LinkedIn
+          </a>
 
-          <button className="w-1/2 sm:w-auto flex gap-2 items-center justify-center px-8 md:px-10 py-2 border border-black rounded-full text-sm tracking-wide hover:bg-black hover:text-white transition">
-            <a href="" className='flex gap-2 items-center justify-center'>
-              <ImGithub className="text-lg" />
-              GitHub
-            </a>
-          </button>
+          {/* GitHub */}
+          <a
+            href="https://github.com/GauravSinghNegi16"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-1/2 sm:w-auto flex gap-2 items-center justify-center px-8 md:px-10 py-2 border border-black rounded-full text-sm tracking-wide hover:bg-black hover:text-white transition"
+          >
+            <ImGithub className="text-lg" />
+            GitHub
+          </a>
 
         </div>
 
